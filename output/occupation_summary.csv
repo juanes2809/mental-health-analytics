@@ -1,0 +1,4 @@
+Occupation,users,avg_screen_time,avg_sleep_hours,avg_stress,burnout_rate,high_risk_share
+Student,677,6.9,6.07,5.33,54.8,13.1
+Employed,646,7.07,5.95,5.46,50.0,14.7
+Unemployed,677,6.86,6.0,5.44,49.8,13.6
